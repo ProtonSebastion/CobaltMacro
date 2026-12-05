@@ -8,4 +8,4 @@ Made By ProtonSebastian
 - Small Project
 
 **CHANGELOGS***
-- Rework With PyQT6 Fully
+- Rework With PyQT6 Fully (Work In Progress)
